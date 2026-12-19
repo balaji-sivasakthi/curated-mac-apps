@@ -4055,14 +4055,6 @@
       "pageTitle": "Shuffle - A fast, native file manager for macOS",
       "sha256": "ec6a7deb7100943c7359c237f408aa45f6e23d5637ba084f9c28476c3923f57c"
     },
-    "db0a941fdd82": {
-      "path": "app-icons/db0a941fdd82.png",
-      "source": "https://lo.cafe/lo-rain",
-      "iconUrl": "https://lo.cafe/assets/luciano-568c8add5911/lo-cafe-original-400.png",
-      "method": "website-apple-touch-icon",
-      "pageTitle": "lo-rain: rain, snow and a live sky on your Mac desktop | lo.cafe",
-      "sha256": "ad398dd4b039d5f7d271a4ac21913eeb5c94e5f838028a421c4982691d0c1253"
-    },
     "d5757d6644a5": {
       "path": "app-icons/d5757d6644a5.png",
       "source": "https://macpacker.app",
@@ -9041,6 +9033,38 @@
       "pageTitle": "Rize Docs | Rize Documentation — Automatic Time Tracking",
       "sha256": "5b3cacbf2e05c51c0aef8a2b2055373782903bf24a0f1412d5e1189d4e8120f2",
       "pageUrl": "https://docs.rize.io"
+    },
+    "ee581578d0cc": {
+      "path": "app-icons/ee581578d0cc.png",
+      "source": "https://ploppo.app/",
+      "iconUrl": "https://ploppo.app/apple-touch-icon.png",
+      "method": "website-apple-touch-icon",
+      "pageTitle": "Ploppo: mechanical keyboard sounds for your Mac",
+      "sha256": "e6064f868c768cb8d1751e0f67dd562bddd473393bcfb1ba9dca3c4773d7cb33"
+    },
+    "ed34200c473d": {
+      "path": "app-icons/ed34200c473d.png",
+      "source": "https://lorain.app/",
+      "iconUrl": "https://lorain.app/icon.png",
+      "method": "website-apple-touch-icon",
+      "pageTitle": "lo-rain: rain, snow and a live sky for your Mac desktop",
+      "sha256": "564b626a393720b4086e68dca3a8d76bbd9462e07aa8cb476eb7223af870fb17"
+    },
+    "16e081fd5f63": {
+      "path": "app-icons/16e081fd5f63.png",
+      "source": "https://magicdock.app/",
+      "iconUrl": "https://magicdock.app/apple-touch-icon.png",
+      "method": "website-apple-touch-icon",
+      "pageTitle": "Magic Dock for Mac: Widgets, Themes and Workspaces",
+      "sha256": "accf08c50302db9a8d3415db663beae5af9302a0dc54148fe1987a56450d36eb"
+    },
+    "a5d5602e7a10": {
+      "path": "app-icons/a5d5602e7a10.png",
+      "source": "https://notchnook.pro/",
+      "iconUrl": "https://notchnook.pro/apple-icon.png?ed793b4da5fbdaf3",
+      "method": "website-apple-touch-icon",
+      "pageTitle": "NotchNook Pro — The original notch app for Mac, rebuilt",
+      "sha256": "de1b4528fcc5917a70c5092ab384800e871e01f124d2c5382318a8f010325011"
     }
   },
   "websiteScanned": [
@@ -9139,6 +9163,7 @@
     "16300e582cec",
     "1668e9146832",
     "167eb50c24ad",
+    "16e081fd5f63",
     "173cbf1425de",
     "17ab7a38f359",
     "180bc980428e",
@@ -9727,6 +9752,7 @@
     "a56fc1633d0f",
     "a5a925ff1628",
     "a5b5b2e995e6",
+    "a5d5602e7a10",
     "a5e27aa93057",
     "a5ffc1838043",
     "a628f70469f7",
@@ -10011,8 +10037,10 @@
     "ecced2123ae6",
     "ecd86d75bbca",
     "ed2a33c4fb1b",
+    "ed34200c473d",
     "eda9e0494071",
     "edd1148de1b5",
+    "ee581578d0cc",
     "eed993c8e3ab",
     "ef05a9fcc5c2",
     "efc16b7d4d92",
