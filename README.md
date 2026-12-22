@@ -6,7 +6,7 @@ Mac apps for everyday work, creative projects, and development — collected in 
 
 [![Sponsor balaji-sivasakthi](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/balaji-sivasakthi)
 
-Browse **2,856 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
+Browse **2,857 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
 
 Built something for Mac? [Submit your app](CONTRIBUTING.md#submit-your-app). Found a broken link or an app worth adding? Open an issue or send a pull request.
 
@@ -1522,6 +1522,7 @@ Each category uses the same four columns: **App**, **Purpose**, **Availability**
 | [Muxie](https://muxie.duhnnie.com) | Last.fm scrobbler for Apple Music, Spotify Desktop, iPod Classic, Rockbox devices and some others. | Free option | [Website](https://muxie.duhnnie.com) |
 | [MyMedia](https://github.com/photangralenphie/MyMedia) | Display and watch your local movie and TV show library. | Free option | [Website](https://github.com/photangralenphie/MyMedia) · [Source](https://github.com/photangralenphie/MyMedia) |
 | [nastro](https://github.com/scaccogatto/nastro) | Terminal call recorder for macOS that captures system audio and mic (no bot joins the call) and transcribes on-device with speaker diarization, via TUI or headless CLI. | See website | [Website](https://github.com/scaccogatto/nastro) · [Source](https://github.com/scaccogatto/nastro) |
+| [Native IPTV](https://nativetv.app/) | Media player for Plex, Jellyfin, Emby, SMB/NAS, WebDAV, M3U/XMLTV, and Xtream Codes sources, with HDR direct play and multi-view. Brings no content of its own. | Free + Pro | [Website](https://nativetv.app/) · [App Store](https://apps.apple.com/app/id6810691537?platform=mac) |
 | [NativeVoice](https://github.com/trustbe/nativevoice) | Hotkey dictation focused on languages underserved by built-in Mac speech recognition. | See website | [Website](https://github.com/trustbe/nativevoice) · [Source](https://github.com/trustbe/nativevoice) |
 | [Natron](https://natrongithub.github.io/) | Open-source node-based compositing software. | Free option | [Website](https://natrongithub.github.io/) · [Source](https://github.com/MrKepzie/Natron) |
 | [Newcast](https://github.com/nbolar/Newcast) | Lightweight third-party podcast player focused on a clean listening experience. | See website | [Website](https://github.com/nbolar/Newcast) · [Source](https://github.com/nbolar/Newcast) |

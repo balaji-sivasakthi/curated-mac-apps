@@ -9065,6 +9065,14 @@
       "method": "website-apple-touch-icon",
       "pageTitle": "NotchNook Pro — The original notch app for Mac, rebuilt",
       "sha256": "de1b4528fcc5917a70c5092ab384800e871e01f124d2c5382318a8f010325011"
+    },
+    "2a6bc6d20325": {
+      "path": "app-icons/2a6bc6d20325.jpg",
+      "method": "app-store",
+      "source": "https://apps.apple.com/app/id6810691537?platform=mac",
+      "appleId": "6810691537",
+      "appleTitle": "Native IPTV: Smart TV Player",
+      "sha256": "24cb21a770c0f9d46a42905a3ed93a685d0f74f9730f5e1327619d7cc10db572"
     }
   },
   "websiteScanned": [
