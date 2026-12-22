@@ -9073,6 +9073,14 @@
       "appleId": "6810691537",
       "appleTitle": "Native IPTV: Smart TV Player",
       "sha256": "24cb21a770c0f9d46a42905a3ed93a685d0f74f9730f5e1327619d7cc10db572"
+    },
+    "bb9ab7ae29c7": {
+      "path": "app-icons/bb9ab7ae29c7.png",
+      "source": "https://adun.dev/",
+      "iconUrl": "https://adun.dev/apple-touch-icon.png?v=651450b390f6",
+      "method": "website-apple-touch-icon",
+      "pageTitle": "Personal AI Tutor for Self-Study and Skill Building | Adun",
+      "sha256": "651450b390f6317c3a295b0a9bc4accd37df4c008570a74478c5eacadd7fd924"
     }
   },
   "websiteScanned": [
@@ -9849,6 +9857,7 @@
     "baa5d3ae1540",
     "baf30259bce3",
     "baf44667263b",
+    "bb9ab7ae29c7",
     "bc12975f811f",
     "bc3a65edd0ec",
     "bc6c44cd1d4f",

@@ -6,7 +6,7 @@ Mac apps for everyday work, creative projects, and development — collected in 
 
 [![Sponsor balaji-sivasakthi](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/balaji-sivasakthi)
 
-Browse **2,857 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
+Browse **2,858 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
 
 Built something for Mac? [Submit your app](CONTRIBUTING.md#submit-your-app). Found a broken link or an app worth adding? Open an issue or send a pull request.
 
@@ -1824,6 +1824,7 @@ Tools for backing up files, syncing preferences, and restoring data.
 
 | App | Purpose | Availability | Resources |
 | --- | --- | --- | --- |
+| [Adun](https://adun.dev/) | AI tutor that checks your reasoning and gives you a new problem to try, with local models through Ollama or LM Studio. Requires Apple silicon and paid access. | See website | [Website](https://adun.dev/) |
 | [InVesalius](https://github.com/invesalius/invesalius3) | 3D medical imaging reconstruction software | See website | [Website](https://github.com/invesalius/invesalius3) · [Source](https://github.com/invesalius/invesalius3) |
 | [Leafy](https://leafyapp.uk/) | Look up any word on screen with ⌥A, including in PDFs and images, and save it to a searchable local library. | Free option | [Website](https://leafyapp.uk/) |
 | [NearWord](https://nearword.app/) | Point at any word on screen, even in a game or a scanned PDF, and see what it means right next to it. | Free + Pro | [Website](https://nearword.app/) |
