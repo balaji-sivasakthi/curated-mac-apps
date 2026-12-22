@@ -6,7 +6,7 @@ Mac apps for everyday work, creative projects, and development — collected in 
 
 [![Sponsor balaji-sivasakthi](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/balaji-sivasakthi)
 
-Browse **2,855 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
+Browse **2,856 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
 
 Built something for Mac? [Submit your app](CONTRIBUTING.md#submit-your-app). Found a broken link or an app worth adding? Open an issue or send a pull request.
 
@@ -2219,6 +2219,7 @@ Tools for backing up files, syncing preferences, and restoring data.
 | [TopOff](https://github.com/ihazgithub/TopOff) | Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill. | See website | [Website](https://github.com/ihazgithub/TopOff) · [Source](https://github.com/ihazgithub/TopOff) |
 | [TraceBar](https://github.com/tracebar-app/tracebar) | Continuous graphical traceroute monitoring for the menu bar. | See website | [Website](https://github.com/tracebar-app/tracebar) · [Source](https://github.com/tracebar-app/tracebar) |
 | [TranslateAir](https://www.translateair.com/) | AI translation and OCR from the menu bar, 100+ languages. | See website | [Website](https://www.translateair.com/) |
+| [TripleClick](https://github.com/wilu222/tripleclick) | Menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag. | Free | [Website](https://github.com/wilu222/tripleclick) · [Source](https://github.com/wilu222/tripleclick) |
 | [TuckBar](https://github.com/lelanddutcher/TuckBar) | Auto-hides the menu bar on selected displays and shows it again when you reach for it. | See website | [Website](https://github.com/lelanddutcher/TuckBar) · [Source](https://github.com/lelanddutcher/TuckBar) |
 | [TypeCue](https://typecue.app) | Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace, for demo recordings and live presentations. | Free option | [Website](https://typecue.app) · [Source](https://github.com/alexpolonsky/TypeCue) |
 | [usage](https://aqua5230.github.io/usage/) | macOS menu bar app that pins Claude Code, Codex, and Antigravity CLI quota and burn rate to the screen, read from local session files. | See website | [Website](https://aqua5230.github.io/usage/) · [Source](https://github.com/aqua5230/usage) |
