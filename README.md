@@ -6,7 +6,7 @@ Mac apps for everyday work, creative projects, and development — collected in 
 
 [![Sponsor balaji-sivasakthi](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/balaji-sivasakthi)
 
-Browse **2,858 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
+Browse **2,859 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
 
 Built something for Mac? [Submit your app](CONTRIBUTING.md#submit-your-app). Found a broken link or an app worth adding? Open an issue or send a pull request.
 
@@ -169,6 +169,7 @@ Each category uses the same four columns: **App**, **Purpose**, **Availability**
 | [Downright](https://downright.cc/) | Native macOS Markdown reader and editor for ordinary files, with Quick Look, Finder thumbnails, source-preserving rendering, and safe review of external rewrites. | See website | [Website](https://downright.cc/) · [Source](https://github.com/ezzy1630/Downright) |
 | [Edmund](https://github.com/I7T5/Edmund) | Minimal, native macOS Markdown editor with live preview; works with your existing files, no vault. | Free option | [Website](https://github.com/I7T5/Edmund) · [Source](https://github.com/I7T5/Edmund) · Native |
 | [EME](https://github.com/egoist/eme) | Open-source Markdown editor with an interface like Chrome. | See website | [Website](https://github.com/egoist/eme) · Open source · [Source](https://github.com/egoist/eme) |
+| [Folia for Mac](https://www.foliapad.com/) | Edit Markdown files in place and preview saved notes in Finder with Quick Look. | Paid once | [Website](https://www.foliapad.com/) · [Download](https://www.foliapad.com/download) |
 | [Gingko](https://github.com/gingko/client) | Tree-structured markdown editor for macOS, Windows, and Linux. | See website | [Website](https://github.com/gingko/client) · [Source](https://github.com/gingko/client) |
 | [Glance](https://glance.md/) | Native Markdown viewer and Quick Look extension. | See website | [Website](https://glance.md/) |
 | [Glim](https://github.com/NeoPanic/Glim) | File viewer for Markdown, source code, Git diffs, PDFs, and ebooks, with basic text editing. | Free | [Website](https://github.com/NeoPanic/Glim) · [Source](https://github.com/NeoPanic/Glim) · [Download](https://github.com/NeoPanic/Glim/releases/latest) |
