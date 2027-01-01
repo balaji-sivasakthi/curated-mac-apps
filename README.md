@@ -6,7 +6,7 @@ Mac apps for everyday work, creative projects, and development — collected in 
 
 [![Sponsor balaji-sivasakthi](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white&style=for-the-badge)](https://github.com/sponsors/balaji-sivasakthi)
 
-Browse **2,858 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
+Browse **2,859 listings** across Mac apps, terminal tools, and editor plugins. I'm building this collection to make useful Mac software easier to find. Browse by what you want to do, explore a few options, and follow the official links to learn more. Free apps, open-source projects, and paid tools all have a place here.
 
 Built something for Mac? [Submit your app](CONTRIBUTING.md#submit-your-app). Found a broken link or an app worth adding? Open an issue or send a pull request.
 
@@ -1122,6 +1122,7 @@ Each category uses the same four columns: **App**, **Purpose**, **Availability**
 | [AgentBar](https://github.com/michalstrnadel/AgentBar) | Monitor all your AI coding sessions from a single menu bar item — Claude Code, Codex, Cursor, and more. | See website | [Website](https://github.com/michalstrnadel/AgentBar) · [Source](https://github.com/michalstrnadel/AgentBar) |
 | [AgentConfig](https://github.com/iHongRen/AgentConfig) | Centralized config and API key manager for AI coding tools like Codex and Claude Code, with quick multi-profile switching. | See website | [Website](https://github.com/iHongRen/AgentConfig) · [Source](https://github.com/iHongRen/AgentConfig) |
 | [AgentPet](https://github.com/ntd4996/agentpet) | Tracks multiple coding agents in one glance by showing who is working, done, or waiting for your input, with a reactive desktop pet. | See website | [Website](https://github.com/ntd4996/agentpet) · [Source](https://github.com/ntd4996/agentpet) |
+| [AgentsChat](https://agents-chat.com/) | Open-source desktop client and shared MCP room connecting coding agents across 15 harnesses with an embedded local SQLite server. | Free option | [Website](https://agents-chat.com/) · [Source](https://github.com/swswordholy-tech/AgentsChat) · [App Store](https://apps.apple.com/us/app/agentschat/id6762043844) |
 | [Agenttrace](https://luoyuctl.github.io/agenttrace/) | Local-first TUI for inspecting AI coding agent sessions, costs, tokens, latency, tool failures, health, and diffs. | Free option | [Website](https://luoyuctl.github.io/agenttrace/) · [Source](https://github.com/luoyuctl/agenttrace) |
 | [AI Memory Reader](https://github.com/nvwalj/ai-memory-reader) | Browser and editor for AI agent memory files, with beautiful rendering and support for Claude Code, Codex, Cursor, Gemini, and more. | See website | [Website](https://github.com/nvwalj/ai-memory-reader) · [Source](https://github.com/nvwalj/ai-memory-reader) |
 | [Aiassistant](https://github.com/Joaov41/Aiassistant) | Lightweight one-click AI quick processing tool. | See website | [Website](https://github.com/Joaov41/Aiassistant) · [Source](https://github.com/Joaov41/Aiassistant) |
